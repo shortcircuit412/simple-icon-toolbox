@@ -49,3 +49,6 @@ A modern, user-friendly Python GUI application to convert standard images into h
 
 ## 📄 License
 See the LICENSE file for details.
+
+<img width="962" height="722" alt="grafik" src="https://github.com/user-attachments/assets/6d1e6f72-c265-43bb-94a9-f592d8568270" />
+
